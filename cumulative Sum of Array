@@ -1,0 +1,8 @@
+
+a=[0,1,2,3,4,5]
+total=0
+result=[]
+for num in a:
+toatal=total+num
+result.append(total)
+print("Cumulative sum:", result)
