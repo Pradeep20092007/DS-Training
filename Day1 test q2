@@ -1,0 +1,28 @@
+salaries = []
+
+print("Enter the monthly salaries of 10 employees:")
+for i in range(10):
+    salary = float(input(f"Employee {i + 1} salary: "))
+    salaries.append(salary)
+
+highest = max(salaries)
+lowest = min(salaries)
+
+print(f"\nHighest salary: {highest:.2f}")
+print(f"Lowest salary: {lowest:.2f}")
+
+OUTPUT:
+Enter the monthly salaries of 10 employees:
+Employee 1 salary: 25000
+Employee 2 salary: 32000
+Employee 3 salary: 18500
+Employee 4 salary: 45000
+Employee 5 salary: 29000
+Employee 6 salary: 38000
+Employee 7 salary: 22000
+Employee 8 salary: 50000
+Employee 9 salary: 19500
+Employee 10 salary: 35000
+
+Highest salary: 50000.00
+Lowest salary: 18500.00
