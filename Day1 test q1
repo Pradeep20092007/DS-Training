@@ -1,0 +1,32 @@
+def main():
+    prices = [] 
+    print("Enter the original prices of 5 products:")
+    for i in range(5):
+        while True:
+            try:
+                price = float(input(f"Product {i + 1} price: "))
+                prices.append(price)
+                break
+            except ValueError:
+                print("Please enter a valid number.")
+    updated_prices = [price * 1.10 for price in prices]
+    print("\nUpdated Prices (10% increase):")
+    for i, updated in enumerate(updated_prices, start=1):
+        print(f"Product {i}: {updated:.2f}")
+if __name__ == "__main__":
+    main()
+
+OUTPUT:
+Enter the original prices of 5 products:
+Product 1 price: 100
+Product 2 price: 50
+Product 3 price: 25.5
+Product 4 price: 80
+Product 5 price: 12.75
+
+Updated Prices (10% increase):
+Product 1: 110.00
+Product 2: 55.00
+Product 3: 28.05
+Product 4: 88.00
+Product 5: 14.02
