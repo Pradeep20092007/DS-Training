@@ -1,0 +1,19 @@
+TARGET_ML = 2500  # Recommended daily target in milliliters (2.5 L)
+DAYS = 5
+TIMES_PER_DAY = 3
+for day in range(1, DAYS + 1):
+    print(f"\nDay {day} ")
+    cumulative = 0
+    for slot in range(1, TIMES_PER_DAY + 1):
+        amount = float(input(f"Enter water intake {slot} (ml): "))
+        cumulative += amount
+        print(f"Cumulative intake so far today: {cumulative:.0f} ml")
+    print(f"\nDay {day} Total Water Intake: {cumulative:.0f} ml (Target: {TARGET_ML} ml)")
+    if cumulative >= TARGET_ML:
+        print("Status: Target achieved!")
+    else:
+        shortfall = TARGET_ML - cumulative
+        print(f"Status: Target not achieved ({shortfall:.0f} ml short).")
+
+Output:
+
