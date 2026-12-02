@@ -1,4 +1,4 @@
-TARGET_ML = 2500  # Recommended daily target in milliliters (2.5 L)
+TARGET_ML = 2500  
 DAYS = 5
 TIMES_PER_DAY = 3
 for day in range(1, DAYS + 1):
