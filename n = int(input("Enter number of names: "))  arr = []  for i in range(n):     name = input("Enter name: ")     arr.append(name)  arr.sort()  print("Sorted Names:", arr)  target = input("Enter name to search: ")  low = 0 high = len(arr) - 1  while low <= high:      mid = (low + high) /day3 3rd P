@@ -3,7 +3,7 @@ arr = []
 for i in range(n):
     name = input("Enter name: ")
     arr.append(name)
-arr.sort()
+arr.sort(key=lambda x: (x.isdigit(), x))
 print("Sorted Names:", arr)
 target = input("Enter name to search: ")
 low = 0
@@ -13,7 +13,7 @@ while low <= high:
     if arr[mid] == target:
         print("Name found at index", mid)
         break
-    elif arr[mid] < target:
+    elif (arr[mid].isdigit(), arr[mid]) < (target.isdigit(), target):
         low = mid + 1
     else:
         high = mid - 1
