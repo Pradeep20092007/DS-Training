@@ -1,0 +1,24 @@
+n = int(input("Enter number of students: "))
+marks = []
+for i in range(n):
+    mark = int(input("Enter student mark: "))
+    marks.append(mark)
+for i in range(1, n):
+    key = marks[i]
+    j = i - 1
+    while j >= 0 and marks[j] > key:
+        marks[j + 1] = marks[j]
+        j = j - 1
+    marks[j + 1] = key
+print("Marks in ascending order:", marks)
+
+output:
+
+Enter number of students: 5
+Enter student mark: 45
+Enter student mark: 20
+Enter student mark: 80
+Enter student mark: 35
+Enter student mark: 60
+
+Marks in ascending order: [20, 35, 45, 60, 80]
