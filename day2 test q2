@@ -1,0 +1,42 @@
+n1 = int(input("Enter number of songs in playlist 1: "))
+arr1 = []
+for i in range(n1):
+    song = int(input("Enter song ID: "))
+    arr1.append(song)
+n2 = int(input("Enter number of songs in playlist 2: "))
+arr2 = []
+for i in range(n2):
+    song = int(input("Enter song ID: "))
+    arr2.append(song)
+arr1.sort()
+arr2.sort()
+merged = []
+i = 0
+j = 0
+while i < n1 and j < n2:
+    if arr1[i] < arr2[j]:
+        merged.append(arr1[i])
+        i += 1
+    else:
+        merged.append(arr2[j])
+        j += 1
+while i < n1:
+    merged.append(arr1[i])
+    i += 1
+while j < n2:
+    merged.append(arr2[j])
+    j += 1
+print("Merged playlist:", merged)
+
+output:
+Enter number of songs in playlist 1: 3
+Enter song ID: 10
+Enter song ID: 30
+Enter song ID: 50
+
+Enter number of songs in playlist 2: 3
+Enter song ID: 20
+Enter song ID: 40
+Enter song ID: 60
+
+Merged playlist: [10, 20, 30, 40, 50, 60]
