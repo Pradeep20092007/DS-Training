@@ -13,6 +13,7 @@
 | [0035-search-insert-position](https://github.com/Pradeep20092007/DS-Training/tree/main/0035-search-insert-position/) | Easy |
 | [0075-sort-colors](https://github.com/Pradeep20092007/DS-Training/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0088-merge-sorted-array/) | Easy |
+| [0189-rotate-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0189-rotate-array/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -21,6 +22,7 @@
 | [0088-merge-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0088-merge-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Pradeep20092007/DS-Training/tree/main/0141-linked-list-cycle/) | Easy |
 | [0148-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0148-sort-list/) | Medium |
+| [0189-rotate-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0189-rotate-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -40,6 +42,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Pradeep20092007/DS-Training/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/Pradeep20092007/DS-Training/tree/main/0009-palindrome-number/) | Easy |
+| [0189-rotate-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0189-rotate-array/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
