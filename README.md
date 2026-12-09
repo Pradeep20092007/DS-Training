@@ -12,11 +12,13 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0035-search-insert-position](https://github.com/Pradeep20092007/DS-Training/tree/main/0035-search-insert-position/) | Easy |
 | [0075-sort-colors](https://github.com/Pradeep20092007/DS-Training/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0088-merge-sorted-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/Pradeep20092007/DS-Training/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0088-merge-sorted-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -45,6 +47,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Pradeep20092007/DS-Training/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0088-merge-sorted-array/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
