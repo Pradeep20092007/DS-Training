@@ -1,0 +1,227 @@
+Level 1: Create and access
+Q1. Marks record
+A teacher records five marks: 78, 85, 62, 90, 71. Create the list. Print the whole list, the first mark, the last mark and how many marks there are.
+Q2. Numbered fruit list
+A shop has the fruits apple, banana, mango and grapes. Print them as a numbered list starting from 1.
+Q3. Read marks from the user
+Ask the user how many marks they want to enter, read that many marks, store them in a list and print the list.
+Q4. Correct a record
+The third mark in [78, 85, 62, 90, 71] was typed wrongly. Change it to 95. Then add a late student's mark, 88, at the end.
+
+q1.)
+marks = [78, 85, 62, 90, 71]
+
+print("All marks:", marks)
+print("First mark:", marks[0])
+print("Last mark:", marks[-1])
+print("Number of marks:", len(marks))
+
+q2.)
+fruits = ["apple", "banana", "mango", "grapes"]
+for i in range(len(fruits)):
+    print(i + 1, fruits[i])
+
+q3)
+n = int(input("How many marks do you want to enter? "))
+marks = []
+for i in range(n):
+    mark = int(input("Enter mark: "))
+    marks.append(mark)
+print("Marks list:", marks)
+
+q4)
+marks = [78, 85, 62, 90, 71]
+marks[2] = 95
+marks.append(88)
+print("Updated marks:", marks)
+-------------------------------------------------------------------------------------------------
+
+Level 2: Traverse and calculate
+Q5. Weekly sales total
+Daily sales are 1200, 850, 920, 1500 and 700. Find the total without using sum().
+Q6. Average sales
+Using the same sales list, print the average.
+Q7. Hottest day
+The temperatures for five days are 31, 29, 34, 36 and 30. Find the highest without using max().
+Q8. Coldest day
+From the same temperatures, find the lowest.
+Q9. Even and odd count
+From the numbers 12, 7, 9, 20, 5 and 8, count how many are even and how many are odd.
+
+Q10. Students who passed
+Marks are 78, 45, 90, 33, 67 and 82. Count how many students scored 60 or above.
+
+q5.)
+sales = [1200, 850, 920, 1500, 700]
+total = 0
+for i in sales:
+    total = total + i
+print("Total weekly sales:", total)
+
+q6)
+sales = [1200, 850, 920, 1500, 700]
+total = 0
+for i in sales:
+    total = total + i
+average = total / len(sales)
+print("Average sales:", average)
+
+q7.)
+temperatures = [31, 29, 34, 36, 30]
+highest = temperatures[0]
+for i in temperatures:
+    if i > highest:
+        highest = i
+print("Highest temperature:", highest)
+
+q8.)
+temperatures = [31, 29, 34, 36, 30]
+lowest = temperatures[0]
+for i in temperatures:
+    if i < lowest:
+        lowest = i
+print("Lowest temperature:", lowest)
+
+q9.)
+numbers = [12, 7, 9, 20, 5, 8]
+even = 0
+odd = 0
+for i in numbers:
+    if i % 2 == 0:
+        even = even + 1
+    else:
+        odd = odd + 1
+print("Even numbers count:", even)
+print("Odd numbers count:", odd)
+---------------------------------------------------------------------------------------------
+
+Level 3: Search and change
+Q11. Find a roll number
+The roll numbers are 101, 105, 102, 108 and 103. Search for a roll number. If present, print its position; if not, print Not found.
+Q12. Count a candidate's votes
+Votes are A, B, A, C, A, B. Count the votes for A.
+Q13. All positions of a value
+In the list 4, 2, 4, 7, 4, print every position where 4 appears.
+Q14. Waiting queue
+A queue has Ravi, Meena and Karan. Asha joins at the end. Divya, a VIP, joins at the front. The first person in the queue is served. Then Meena leaves. Print who was served and who is still waiting.
+Q15. Fix sensor readings
+Sensor readings are 12, -5, 8, -1 and 20. Negative readings are errors, so replace each with 0.
+Q16. Square areas
+Square sides are 1, 2, 3, 4 and 5. Create a new list with the area of each square.
+
+q11.)
+roll_numbers = [101, 105, 102, 108, 103]
+search = int(input("Enter roll number: "))
+if search in roll_numbers:
+    print("Position:", roll_numbers.index(search))
+else:
+    print("Not found")
+
+q12.)
+votes = ["A", "B", "A", "C", "A", "B"]
+count = 0
+for i in votes:
+    if i == "A":
+        count = count + 1
+print("Votes for A:", count)
+
+q13.)
+numbers = [4, 2, 4, 7, 4]
+for i in range(len(numbers)):
+    if numbers[i] == 4:
+        print("Position:", i)
+
+q14.)
+queue = ["Ravi", "Meena", "Karan"]
+queue.append("Asha")
+queue.insert(0, "Divya")
+served = queue.pop(0)
+queue.remove("Meena")
+print("Served person:", served)
+print("Waiting queue:", queue)
+
+q15.)
+readings = [12, -5, 8, -1, 20]
+for i in range(len(readings)):
+    if readings[i] < 0:
+        readings[i] = 0
+print("Corrected readings:", readings)
+
+q16.)
+sides = [1, 2, 3, 4, 5]
+areas = []
+for i in sides:
+    area = i * i
+    areas.append(area)
+print("Square areas:", areas)
+  ------------------------------------------------------------------------------------------------
+
+Level 4: Build new lists
+Q17. Split even and odd
+Split 10, 15, 22, 7, 8 and 9 into two lists, one with the even numbers and one with the odd numbers.
+Q18. Reverse a list
+Reverse 1, 2, 3, 4, 5 into a new list without using reverse() or slicing.
+Q19. Students in both clubs
+The Python club has Asha, Ravi, Meena and Karan. The AI club has Meena, Divya and Ravi. Make a list of students who are in both clubs.
+Q20. Remove duplicate registrations
+The roll numbers 101, 105, 102, 105, 103 and 101 were entered. Keep each roll number once, in the original order.
+Q21. The number that appears once
+In 4, 1, 2, 1, 2 every number appears twice except one. Find the one that appears only once.
+Q22. Second highest score
+Scores are 45, 88, 67, 90 and 82. Find the second highest score without sorting.
+
+q17.)
+numbers = [10, 15, 22, 7, 8, 9]
+even = []
+odd = []
+for i in numbers:
+    if i % 2 == 0:
+        even.append(i)
+    else:
+        odd.append(i)
+print("Even numbers:", even)
+print("Odd numbers:", odd)
+
+q18.)
+numbers = [1, 2, 3, 4, 5]
+reversed_list = []
+for i in numbers:
+    reversed_list.insert(0, i)
+print("Original list:", numbers)
+print("Reversed list:", reversed_list)
+
+q19.)
+python_club = ["Asha", "Ravi", "Meena", "Karan"]
+ai_club = ["Meena", "Divya", "Ravi"]
+both = []
+for i in python_club:
+    if i in ai_club:
+        both.append(i)
+print("Students in both clubs:", both)
+
+q20.)
+roll_numbers = [101, 105, 102, 105, 103, 101]
+unique = []
+for i in roll_numbers:
+    if i not in unique:
+        unique.append(i)
+print("Unique roll numbers:", unique)
+
+q21.)
+numbers = [4, 1, 2, 1, 2]
+for i in numbers:
+    if numbers.count(i) == 1:
+        print("Number appearing once:", i)
+
+  q22.)
+scores = [45, 88, 67, 90, 82]
+highest = scores[0]
+second = scores[0]
+for i in scores:
+    if i > highest:
+        second = highest
+        highest = i
+    elif i > second and i != highest:
+        second = i
+print("Highest score:", highest)
+print("Second highest score:", second)
