@@ -17,6 +17,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Pradeep20092007/DS-Training/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Pradeep20092007/DS-Training/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0561-array-partition](https://github.com/Pradeep20092007/DS-Training/tree/main/0561-array-partition/) | Easy |
+| [0704-binary-search](https://github.com/Pradeep20092007/DS-Training/tree/main/0704-binary-search/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -58,6 +59,7 @@
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Pradeep20092007/DS-Training/tree/main/0035-search-insert-position/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Pradeep20092007/DS-Training/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0704-binary-search](https://github.com/Pradeep20092007/DS-Training/tree/main/0704-binary-search/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
