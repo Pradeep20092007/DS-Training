@@ -1,0 +1,103 @@
+1.)
+x=25
+y=35
+z=x+y
+print(z)
+-------------------------------------------------------------------------------------------
+2.)
+a=20
+b=10
+Print("a==b:", a==b)
+Print("a!=b:", a!=b)
+Print("a>b:", a>b)
+Print("a<b:", a<b)
+Print("a>=b:", a>=b)
+Print("a<=b:", a<=b)
+------------------------------------------------------------------------------------------------
+3.)
+mark=75
+if mark>=50:
+  print("pass")
+else:
+  print("fail")
+--------------------------------------------------------------------------------------------------
+4.)
+num = 25
+if num >= 10 and num <= 50:
+    print("Number is between 10 and 50")
+else:
+    print("Number is not between 10 and 50")
+  -------------------------------------------------------------------------------------------------
+5.)
+a = 20
+
+a += 5
+print("After += :", a)
+
+a -= 5
+print("After -= :", a)
+
+a *= 2
+print("After *= :", a)
+
+a /= 2
+print("After /= :", a)
+-----------------------------------------------------------------------------------------------------
+6.)
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+sum = a + b
+difference = a - b
+product = a * b
+quotient = a / b
+
+print("Sum:", sum)
+print("Difference:", difference)
+print("Product:", product)
+print("Quotient:", quotient)
+-----------------------------------------------------------------------------------------------------
+7.)
+length = float(input("Enter length: "))
+breadth = float(input("Enter breadth: "))
+
+area = length * breadth
+
+print("Area of Rectangle:", area)
+----------------------------------------------------------------------------------------------------
+8.)
+m1 = int(input("Enter mark 1: "))
+m2 = int(input("Enter mark 2: "))
+m3 = int(input("Enter mark 3: "))
+m4 = int(input("Enter mark 4: "))
+m5 = int(input("Enter mark 5: "))
+
+total = m1 + m2 + m3 + m4 + m5
+average = total / 5
+
+print("Total Marks:", total)
+print("Average Marks:", average)
+-----------------------------------------------------------------------------------------------------
+9.)
+name = input("Enter product name: ")
+price = float(input("Enter product price: "))
+quantity = int(input("Enter quantity: "))
+
+total = price * quantity
+
+print("Product Name:", name)
+print("Price:", price)
+print("Quantity:", quantity)
+prnt("Final Bill Amount:", total)
+----------------------------------------------------------------------------------------------------
+10.)
+name = input("Enter product name: ")
+price = float(input("Enter product price: "))
+quantity = int(input("Enter quantity: "))
+
+total = price * quantity
+
+print("Product Name:", name)
+print("Product Price:", price)
+print("Quantity:", quantity)
+print("Final Bill:", total)
