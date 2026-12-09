@@ -4,12 +4,14 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Pradeep20092007/DS-Training/tree/main/0014-longest-common-prefix/) | Easy |
 | [0058-length-of-last-word](https://github.com/Pradeep20092007/DS-Training/tree/main/0058-length-of-last-word/) | Easy |
 | [1859-sorting-the-sentence](https://github.com/Pradeep20092007/DS-Training/tree/main/1859-sorting-the-sentence/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Pradeep20092007/DS-Training/tree/main/0001-two-sum/) | Easy |
+| [0014-longest-common-prefix](https://github.com/Pradeep20092007/DS-Training/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0035-search-insert-position](https://github.com/Pradeep20092007/DS-Training/tree/main/0035-search-insert-position/) | Easy |
 | [0075-sort-colors](https://github.com/Pradeep20092007/DS-Training/tree/main/0075-sort-colors/) | Medium |
@@ -128,4 +130,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3379-transformed-array](https://github.com/Pradeep20092007/DS-Training/tree/main/3379-transformed-array/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Pradeep20092007/DS-Training/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
