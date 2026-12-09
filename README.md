@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0058-length-of-last-word](https://github.com/Pradeep20092007/DS-Training/tree/main/0058-length-of-last-word/) | Easy |
+| [1859-sorting-the-sentence](https://github.com/Pradeep20092007/DS-Training/tree/main/1859-sorting-the-sentence/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -75,6 +76,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Pradeep20092007/DS-Training/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0561-array-partition](https://github.com/Pradeep20092007/DS-Training/tree/main/0561-array-partition/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1859-sorting-the-sentence](https://github.com/Pradeep20092007/DS-Training/tree/main/1859-sorting-the-sentence/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,6 +85,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Pradeep20092007/DS-Training/tree/main/0075-sort-colors/) | Medium |
+| [1859-sorting-the-sentence](https://github.com/Pradeep20092007/DS-Training/tree/main/1859-sorting-the-sentence/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
