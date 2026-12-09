@@ -16,6 +16,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/Pradeep20092007/DS-Training/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/Pradeep20092007/DS-Training/tree/main/0035-search-insert-position/) | Easy |
+| [0066-plus-one](https://github.com/Pradeep20092007/DS-Training/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/Pradeep20092007/DS-Training/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0088-merge-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0189-rotate-array/) | Medium |
@@ -62,6 +63,7 @@
 | [0002-add-two-numbers](https://github.com/Pradeep20092007/DS-Training/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/Pradeep20092007/DS-Training/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/Pradeep20092007/DS-Training/tree/main/0009-palindrome-number/) | Easy |
+| [0066-plus-one](https://github.com/Pradeep20092007/DS-Training/tree/main/0066-plus-one/) | Easy |
 | [0189-rotate-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0189-rotate-array/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
