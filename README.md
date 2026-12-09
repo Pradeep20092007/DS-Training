@@ -23,6 +23,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1470-shuffle-the-array](https://github.com/Pradeep20092007/DS-Training/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Pradeep20092007/DS-Training/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [3379-transformed-array](https://github.com/Pradeep20092007/DS-Training/tree/main/3379-transformed-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -122,4 +123,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Pradeep20092007/DS-Training/tree/main/1480-running-sum-of-1d-array/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3379-transformed-array](https://github.com/Pradeep20092007/DS-Training/tree/main/3379-transformed-array/) | Easy |
 <!---LeetCode Topics End-->
