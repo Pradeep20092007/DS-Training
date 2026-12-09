@@ -20,6 +20,7 @@
 | [0075-sort-colors](https://github.com/Pradeep20092007/DS-Training/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0088-merge-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Pradeep20092007/DS-Training/tree/main/0141-linked-list-cycle/) | Easy |
+| [0148-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0148-sort-list/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -33,6 +34,7 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Pradeep20092007/DS-Training/tree/main/0141-linked-list-cycle/) | Easy |
 | [0147-insertion-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0147-insertion-sort-list/) | Medium |
+| [0148-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0148-sort-list/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -53,6 +55,7 @@
 | [0075-sort-colors](https://github.com/Pradeep20092007/DS-Training/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0088-merge-sorted-array/) | Easy |
 | [0147-insertion-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0147-insertion-sort-list/) | Medium |
+| [0148-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0148-sort-list/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -65,4 +68,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Pradeep20092007/DS-Training/tree/main/0141-linked-list-cycle/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0148-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0148-sort-list/) | Medium |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0148-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0148-sort-list/) | Medium |
 <!---LeetCode Topics End-->
