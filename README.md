@@ -21,6 +21,7 @@
 | [0896-monotonic-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0896-monotonic-array/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1470-shuffle-the-array](https://github.com/Pradeep20092007/DS-Training/tree/main/1470-shuffle-the-array/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/Pradeep20092007/DS-Training/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -114,4 +115,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/Pradeep20092007/DS-Training/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Pradeep20092007/DS-Training/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
