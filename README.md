@@ -16,6 +16,7 @@
 | [0189-rotate-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0189-rotate-array/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Pradeep20092007/DS-Training/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Pradeep20092007/DS-Training/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0561-array-partition](https://github.com/Pradeep20092007/DS-Training/tree/main/0561-array-partition/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -65,6 +66,7 @@
 | [0147-insertion-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0147-insertion-sort-list/) | Medium |
 | [0148-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0148-sort-list/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Pradeep20092007/DS-Training/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0561-array-partition](https://github.com/Pradeep20092007/DS-Training/tree/main/0561-array-partition/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -85,4 +87,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0148-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0148-sort-list/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0561-array-partition](https://github.com/Pradeep20092007/DS-Training/tree/main/0561-array-partition/) | Easy |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0561-array-partition](https://github.com/Pradeep20092007/DS-Training/tree/main/0561-array-partition/) | Easy |
 <!---LeetCode Topics End-->
