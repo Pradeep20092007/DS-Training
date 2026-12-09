@@ -54,6 +54,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Pradeep20092007/DS-Training/tree/main/0002-add-two-numbers/) | Medium |
+| [0007-reverse-integer](https://github.com/Pradeep20092007/DS-Training/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/Pradeep20092007/DS-Training/tree/main/0009-palindrome-number/) | Easy |
 | [0189-rotate-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0189-rotate-array/) | Medium |
 ## Recursion
