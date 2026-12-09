@@ -20,6 +20,7 @@
 | [0704-binary-search](https://github.com/Pradeep20092007/DS-Training/tree/main/0704-binary-search/) | Easy |
 | [0896-monotonic-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0896-monotonic-array/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1470-shuffle-the-array](https://github.com/Pradeep20092007/DS-Training/tree/main/1470-shuffle-the-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
