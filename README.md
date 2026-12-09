@@ -18,6 +18,7 @@
 | [0485-max-consecutive-ones](https://github.com/Pradeep20092007/DS-Training/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0561-array-partition](https://github.com/Pradeep20092007/DS-Training/tree/main/0561-array-partition/) | Easy |
 | [0704-binary-search](https://github.com/Pradeep20092007/DS-Training/tree/main/0704-binary-search/) | Easy |
+| [0896-monotonic-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0896-monotonic-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
