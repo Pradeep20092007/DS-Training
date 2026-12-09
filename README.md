@@ -19,16 +19,19 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/Pradeep20092007/DS-Training/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0088-merge-sorted-array/) | Easy |
+| [0141-linked-list-cycle](https://github.com/Pradeep20092007/DS-Training/tree/main/0141-linked-list-cycle/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Pradeep20092007/DS-Training/tree/main/0001-two-sum/) | Easy |
+| [0141-linked-list-cycle](https://github.com/Pradeep20092007/DS-Training/tree/main/0141-linked-list-cycle/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Pradeep20092007/DS-Training/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/Pradeep20092007/DS-Training/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
+| [0141-linked-list-cycle](https://github.com/Pradeep20092007/DS-Training/tree/main/0141-linked-list-cycle/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -56,4 +59,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Pradeep20092007/DS-Training/tree/main/0075-sort-colors/) | Medium |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/Pradeep20092007/DS-Training/tree/main/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
