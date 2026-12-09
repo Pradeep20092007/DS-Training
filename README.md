@@ -19,6 +19,7 @@
 | [0561-array-partition](https://github.com/Pradeep20092007/DS-Training/tree/main/0561-array-partition/) | Easy |
 | [0704-binary-search](https://github.com/Pradeep20092007/DS-Training/tree/main/0704-binary-search/) | Easy |
 | [0896-monotonic-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0896-monotonic-array/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -29,6 +30,7 @@
 | [0148-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0148-sort-list/) | Medium |
 | [0189-rotate-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0189-rotate-array/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Pradeep20092007/DS-Training/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -70,6 +72,7 @@
 | [0148-sort-list](https://github.com/Pradeep20092007/DS-Training/tree/main/0148-sort-list/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Pradeep20092007/DS-Training/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0561-array-partition](https://github.com/Pradeep20092007/DS-Training/tree/main/0561-array-partition/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
