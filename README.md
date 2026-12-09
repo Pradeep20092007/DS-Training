@@ -119,6 +119,7 @@
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/Pradeep20092007/DS-Training/tree/main/0100-same-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Pradeep20092007/DS-Training/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -127,6 +128,7 @@
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/Pradeep20092007/DS-Training/tree/main/0100-same-tree/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Pradeep20092007/DS-Training/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -156,4 +158,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Pradeep20092007/DS-Training/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/Pradeep20092007/DS-Training/tree/main/0100-same-tree/) | Easy |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/Pradeep20092007/DS-Training/tree/main/0100-same-tree/) | Easy |
 <!---LeetCode Topics End-->
