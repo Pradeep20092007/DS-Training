@@ -15,6 +15,7 @@
 | [0088-merge-sorted-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0088-merge-sorted-array/) | Easy |
 | [0189-rotate-array](https://github.com/Pradeep20092007/DS-Training/tree/main/0189-rotate-array/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Pradeep20092007/DS-Training/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0485-max-consecutive-ones](https://github.com/Pradeep20092007/DS-Training/tree/main/0485-max-consecutive-ones/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
